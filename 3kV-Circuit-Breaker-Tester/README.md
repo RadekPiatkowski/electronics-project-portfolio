@@ -93,20 +93,6 @@ W projekcie wykorzystano komunikację światłowodową, umożliwiającą przesy�
 
 ---
 
-## 5. Montaż, uruchamianie i testowanie
-
-Po wykonaniu dedykowanych płytek drukowanych przeprowadzono montaż komponentów elektronicznych oraz uruchamianie poszczególnych modułów.
-
-Zakres prac obejmował:
-
-- Kontrolę poprawności montażu.
-- Diagnostykę układów elektronicznych.
-- Sprawdzanie działania modułów.
-- Uruchamianie oprogramowania.
-- Integrację elektroniki ze stanowiskiem testowym.
-
----
-
 ## Wykorzystane technologie i kompetencje
 
 | Obszar | Zakres |
