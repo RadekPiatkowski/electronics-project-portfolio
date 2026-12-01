@@ -81,9 +81,19 @@ Prace obejmowały również uruchamianie oprogramowania oraz diagnostykę wspó�
 
 ---
 
-## 4. Komunikacja i separacja galwaniczna
+## 4. Panel operatora i komunikacja światłowodowa
 
-W projekcie wykorzystano komunikację światłowodową, umożliwiającą przesyłanie sygnałów pomiędzy modułami bez bezpośredniego połączenia elektrycznego toru komunikacyjnego.
+Na potrzeby stanowiska opracowano dedykowany panel operatora umożliwiający obsługę systemu sterowania oraz uruchamianie wybranych procesów testowych.
+
+W projekcie wykorzystano komunikację światłowodową zapewniającą separację galwaniczną toru komunikacyjnego pomiędzy panelem operatora a głównym sterownikiem.
+
+<p align="center">
+  <img src="PCB_panelu_operatora.jpg" width="70%">
+</p>
+
+<p align="center">
+  <i>Dedykowana płytka PCB panelu operatora.</i>
+</p>
 
 ---
 
