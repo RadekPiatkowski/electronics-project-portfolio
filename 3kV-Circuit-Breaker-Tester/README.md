@@ -1,5 +1,5 @@
 
-# Stanowisko testowe układu komutacyjnego wyłącznika trakcyjnego 3 kV DC
+# Stanowisko testowe układu  wyłącznika trakcyjnego 3 kV DC
 
 **Zleceniodawca:** Firma  
 **Rodzaj projektu:** Elektronika przemysłowa, systemy embedded, automatyka  
