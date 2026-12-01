@@ -43,13 +43,21 @@ Opracowanie dedykowanego modułu elektronicznego odpowiedzialnego za realizację
 
 Zakres prac obejmował projektowanie elektroniki oraz przygotowanie oprogramowania mikrokontrolera.
 
+<p align="center">
+  <img src="Mikrokontroler_ATmega1284.jpg" width="70%">
+</p>
+
 ---
 
 ## 2. Projektowanie elektroniki i PCB
 
-Opracowanie dedykowanych płytek drukowanych przeznaczonych do zastosowań przemysłowych.
+Opracowanie dedykowanych płytek drukowanych oraz układów wykonawczych przeznaczonych do zastosowań przemysłowych.
 
 Prace obejmowały projektowanie schematów elektronicznych, dobór komponentów, rozmieszczenie elementów, prowadzenie ścieżek oraz przygotowanie plików produkcyjnych.
+
+<p align="center">
+  <img src="Tranzystor_IRF9640.jpg" width="70%">
+</p>
 
 ---
 
@@ -75,4 +83,4 @@ Projekt wykonany w ramach zatrudnienia.
 
 Repozytorium ma charakter portfolio zawodowego i przedstawia ogólny zakres wykonanych prac.
 
-Szczegółowa dokumentacja techniczna oraz rozwiązania konstrukcyjne nie są udostępniane ze względu na ochronę informacji przedsiębiorstwa.
+Szczegółowa dokumentacja techniczna, schematy elektroniczne, pliki projektowe PCB oraz kod źródłowy nie są udostępniane ze względu na ochronę informacji przedsiębiorstwa.
