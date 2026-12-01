@@ -2,12 +2,12 @@
 # Stanowisko testowe aparatury trakcyjnej
 
 **Zleceniodawca:** Firma  
-**Kategoria:** Kolejnictwo, elektronika przemysłowa, automatyka, systemy embedded  
+**Kategoria:** Kolejnictwo
 **Realizacja:** Projekt wykonany w ramach zatrudnienia.
 
 ## Opis projektu
 
-Projekt elektronicznego systemu sterowania przeznaczonego do zastosowania w przemysłowym stanowisku testowym aparatury elektrycznej wykorzystywanej w kolejnictwie.
+Projekt elektronicznego systemu sterowania przeznaczonego do  testowania aparatury elektrycznej wykorzystywanej w kolejnictwie.
 
 Celem projektu było opracowanie dedykowanych modułów elektronicznych umożliwiających automatyzację wybranych procesów testowych oraz sterowanie elementami wykonawczymi stanowiska.
 
