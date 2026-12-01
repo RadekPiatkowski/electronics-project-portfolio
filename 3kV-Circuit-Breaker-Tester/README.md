@@ -1,4 +1,3 @@
-
 # Stanowisko testowe układu komutacyjnego wyłącznika trakcyjnego 3 kV DC
 
 **Zleceniodawca:** Firma – projekt wykonany w ramach zatrudnienia.
@@ -68,15 +67,13 @@ Wizualizacja zaprojektowanej płytki układów wykonawczych 110 V DC.
 
 ![Wizualizacja PCB układu wykonawczego](<PCB wykonawcze 110V.png>)
 
-## 5. Panel sterowania operatora
+## 5. Montaż i integracja modułów
 
-Panel umożliwiający obsługę stanowiska oraz uruchamianie sekwencji testowych. Został wyposażony w pięć przycisków sterujących oraz pięć diod LED sygnalizujących stan pracy.
-
-Komunikacja ze sterownikiem odbywa się za pośrednictwem światłowodu.
+Poniższe zdjęcia przedstawiają fizyczną realizację projektu, montaż modułów elektronicznych oraz ich wzajemną integrację w ramach stanowiska testowego.
 
 <p align="center">
-  <img src="Pilot%20do%20stanowiska%20laboratyrtjnego%20.jpg" width="49%">
-  <img src="Wizualizacja%20PCB%20pilota%20sterującego.png" width="49%">
+  <img src="images/assembled-control-module.webp" width="49%">
+  <img src="images/stacked-pcb-assembly.webp" width="49%">
 </p>
 
 ---
