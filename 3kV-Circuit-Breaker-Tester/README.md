@@ -58,7 +58,7 @@ W ramach projektu opracowano schemat elektroniczny, płytkę drukowaną oraz opr
 
 ## 2. Projektowanie elektroniki i PCB
 
-Projekt obejmował opracowanie dedykowanych układów elektronicznych przeznaczonych do zastosowań przemysłowych.
+Projekt obejmował opracowanie dedykowanych układów elektronicznych przeznaczonych do testowania układu.
 
 Zakres prac obejmował dobór komponentów, projektowanie schematów, rozmieszczenie elementów na płytkach drukowanych oraz przygotowanie dokumentacji produkcyjnej.
 
